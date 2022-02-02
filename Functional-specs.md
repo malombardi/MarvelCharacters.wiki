@@ -9,4 +9,3 @@ As I have the freedom to add new functionality on this, I'll be adding this func
     * List of comics where that character can be found
     * Link to the bio (if available) this will open a weblink
 3. Search -> The user will be able to search a particular character once the input has at least 3 letters
-4. Clicking on any image will open a full-screen view for that image.
