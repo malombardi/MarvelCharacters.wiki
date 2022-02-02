@@ -1,6 +1,7 @@
 These images will be an example for the final app. Some things may change in the final app, like the button for the character's detail screen "Bio" will be used instead of "wiki"
 
 ### Splash
+<img src="https://github.com/malombardi/MarvelCharacters/blob/develop/designs/Splash.png" height="300"/>
 ![](https://github.com/malombardi/MarvelCharacters/blob/develop/designs/Splash.png)
 
 ***
