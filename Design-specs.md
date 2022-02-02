@@ -16,6 +16,7 @@ These images will be an example for the final app. Some things may change in the
 ***
 
 ### Character's comics list view
+This is shown as a dialog
 ![](https://github.com/malombardi/MarvelCharacters/blob/develop/designs/Comics.png)
 
 ***
