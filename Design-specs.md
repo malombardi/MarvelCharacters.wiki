@@ -2,20 +2,19 @@ These images will be an example for the final app. Some things may change in the
 
 ### Splash
 <img src="https://github.com/malombardi/MarvelCharacters/blob/develop/designs/Splash.png" height="300"/>
-![](https://github.com/malombardi/MarvelCharacters/blob/develop/designs/Splash.png)
 
 ***
 
 ### Home
-![](https://github.com/malombardi/MarvelCharacters/blob/develop/designs/Home.png)
+<img src="https://github.com/malombardi/MarvelCharacters/blob/develop/designs/Home.png" height="300"/>
 
 ***
 
 ### Character's detail view
-![](https://github.com/malombardi/MarvelCharacters/blob/develop/designs/Detail.png)
+<img src="https://github.com/malombardi/MarvelCharacters/blob/develop/designs/Detail.png" height="300"/>
 
 ***
 
 ### Character's comics list view
 This is shown as a dialog
-![](https://github.com/malombardi/MarvelCharacters/blob/develop/designs/Comics.png)
+<img src="https://github.com/malombardi/MarvelCharacters/blob/develop/designs/Comics.png" height="300"/>
